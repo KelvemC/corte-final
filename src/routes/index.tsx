@@ -68,7 +68,7 @@ const categorias = [
     nome: "Shorts para Redes Sociais",
     icon: SiTiktok,
     desc: "Vídeos curtos com ritmo acelerado, legendas dinâmicas e foco em retenção.",
-    video: "https://www.youtube.com/embed/6vv6N96b_6Y" 
+    video: "https://www.youtube.com/embed/sY3yg3cX0WE" 
   }
 ];
 
