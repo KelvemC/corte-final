@@ -14,6 +14,7 @@ import {
   Sparkles,
   ArrowRight,
   Mail,
+  MessageCircle,
 } from "lucide-react";
 import heroImage from "@/assets/hero-suite.jpg";
 import { Input } from "@/components/ui/input";
@@ -414,6 +415,17 @@ function Index() {
           </form>
         </div>
       </section>
+
+      <a
+        href="https://wa.me/5587991782379"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Falar comigo no WhatsApp"
+        className="fixed right-5 bottom-[calc(1.25rem+env(safe-area-inset-bottom))] z-50 inline-flex min-h-14 items-center gap-3 rounded-full bg-whatsapp px-5 py-3 font-semibold text-whatsapp-foreground shadow-xl transition-transform duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-whatsapp motion-reduce:transition-none sm:right-8"
+      >
+        <MessageCircle aria-hidden="true" className="h-6 w-6 shrink-0" />
+        <span>WhatsApp</span>
+      </a>
 
       <footer className="border-t border-border/60 py-10">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-2 px-5 text-xs text-muted-foreground">
